@@ -1,0 +1,161 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+body {
+    background: 
+        url("https://img.freepik.com/premium-photo/abstract-background-with-soft-pastel-colors-flowing-curves_885831-130844.jpg") 
+        center/cover fixed;
+    color: #333;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    padding: 15px 40px;
+    background: white;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+nav ul {
+    display: flex;
+    gap: 25px;
+    list-style: none;
+}
+
+nav a {
+    text-decoration: none;
+    color: #0086b3;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #00bcd4;
+}
+
+.logo {
+    font-size: 22px;
+    font-weight: bold;
+    color: #0086b3;
+}
+
+.hero {
+    text-align: center;
+    padding: 100px 20px;
+}
+
+.hero h1 {
+    font-size: 42px;
+    color: #007fa6;
+    margin-bottom: 10px;
+}
+
+.hero p {
+    font-size: 18px;
+    color: #555;
+}
+
+.btn {
+    display: inline-block;
+    margin-top: 20px;
+    background: #00bcd4;
+    color: white;
+    padding: 12px 25px;
+    border-radius: 25px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #0086b3;
+}
+
+section {
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 30px;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.1);
+}
+
+h2 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #0086b3;
+}
+
+.glass-card {
+    background: #f3faff;
+    padding: 20px;
+    border-radius: 10px;
+    border-left: 5px solid #00bcd4;
+}
+
+.skill-bar {
+    background: #e3f7fa;
+    height: 30px;
+    border-radius: 8px;
+    margin: 12px 0;
+    position: relative;
+}
+
+.skill-bar span {
+    display: block;
+    height: 100%;
+    background: #00bcd4;
+    color: white;
+    padding-left: 10px;
+    line-height: 30px;
+    border-radius: 8px;
+    width: var(--level);
+    font-weight: 600;
+}
+
+.project-card {
+    background: #f3faff;
+    padding: 20px;
+    border-radius: 12px;
+    margin: 15px 0;
+    border-left: 5px solid #4ac1e2;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+}
+
+form input, form textarea {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    border-radius: 8px;
+    border: 1px solid #bbb;
+}
+
+form button {
+    width: 100%;
+    padding: 12px;
+    background: #00bcd4;
+    color: white;
+    border: none;
+    font-size: 16px;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+form button:hover {
+    background: #0086b3;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    background: #eefaff;
+    margin-top: 40px;
+    font-weight: 600;
+}
